@@ -1,0 +1,14 @@
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\bin\Debug\net6.0\GestionBibliotheque.exe
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\bin\Debug\net6.0\GestionBibliotheque.deps.json
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\bin\Debug\net6.0\GestionBibliotheque.runtimeconfig.json
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\bin\Debug\net6.0\GestionBibliotheque.dll
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\bin\Debug\net6.0\GestionBibliotheque.pdb
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\GestionBibliotheque.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\GestionBibliotheque.AssemblyInfoInputs.cache
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\GestionBibliotheque.AssemblyInfo.cs
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\GestionBibliotheque.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\GestionBibliotheque.dll
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\refint\GestionBibliotheque.dll
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\GestionBibliotheque.pdb
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\GestionBibliotheque.genruntimeconfig.cache
+C:\Users\Dell\Downloads\GestionBibliotheque\GestionBibliotheque\obj\Debug\net6.0\ref\GestionBibliotheque.dll
